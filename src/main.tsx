@@ -1,3 +1,4 @@
+import "./localeGuard.ts"; // first: must run before uPlot reads navigator.language
 import { invoke } from "@tauri-apps/api/core";
 import React from "react";
 import ReactDOM from "react-dom/client";
